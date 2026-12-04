@@ -1,6 +1,6 @@
 {
   "name": "rin-server",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "module": "index.ts",
   "type": "module",
   "scripts": {
@@ -19,7 +19,6 @@
   "devDependencies": {
     "@types/bun": "^1.1.2",
     "drizzle-kit": "^0.21.2",
-    "@cloudflare/vitest-pool-workers": "^0.1.0",
     "typescript": "^5.0.4",
     "strip-indent": "^4.0.0"
   },
